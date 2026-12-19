@@ -1,23 +1,11 @@
-#EXTM3U x-tvg-url="https://iptv-epg.org/files/epg-kgpfdsleyz.xml.gz"
-#EXTINF:-1 tvg-id="Eurosport1.rs",EUROSPORT 1
-http://184585.ipturk.eu:80/SAMISK/ISK11/357317
-#EXTINF:-1 tvg-id="Eurosport2.rs",EUROSPORT 2
-http://184585.ipturk.eu:80/SAMISK/ISK11/357318
-#EXTINF:-1 tvg-id="SkySportF1.de",SKY SPORT F1
-http://184585.ipturk.eu:80/SAMISK/ISK11/232435
-#EXTINF:-1 tvg-id="SkySportF1.de",SKY SPORT F1
-http://184585.ipturk.eu:80/SAMISK/ISK11/230401
-#EXTINF:-1 tvg-id="SkySportMix.de",SKY SPORT MIX
-http://184585.ipturk.eu:80/SAMISK/ISK11/230404
-#EXTINF:-1 tvg-id="SkySportF1.de",SKY SPORT F1
-http://cistakosuza.petica.info/live/Bilburger1/e9XTse/33079.m3u
-#EXTINF:-1 tvg-id="SkySportF1.de",SKY SPORT F1
-http://cistakosuza.petica.info/live/Bilburger1/e9XTse/71731.m3u
-#EXTINF:-1 tvg-id="SkySportMix.de",SKY SPORT MIX
+#EXTM3U x-tvg-url="http://arhiv-raspored.hrt.hr/format/xmltv.xml.gz"
+#EXTINF:-1 tvg-id="hrt - htv1.tv.hrt.hr,HRT 1
 http://cistakosuza.petica.info/live/Bilburger1/e9XTse/25998.m3u
-#EXTINF:-1,FOX SPORTS 1
+#EXTINF:-1,tvg-id="hrt - htv2.tv.hrt.hr,HRT 2
 http://1xtr.icu:8080/584899/548456/46792
-#EXTINF:-1,FOX SPORTS 2
+#EXTINF:-1,tvg-id="hrt - htv3.tv.hrt.hr,HRT 3
 http://1xtr.icu:8080/584899/548456/1847
-#EXTINF:-1,FOX
+#EXTINF:-1,tvg-id="hrt - htv4.tv.hrt.hr,HRT 4
+http://1xtr.icu:8080/584899/548456/324416
+#EXTINF:-1,tvg-id="hrt - hrtint..tv.hrt.hr,HRT Int
 http://1xtr.icu:8080/584899/548456/324416
